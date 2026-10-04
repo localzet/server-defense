@@ -1,0 +1,46 @@
+{
+  "name": "@hackathon/server-defense",
+  "version": "1.0.0",
+  "description": "Browser-based tower defense game for Hackathon platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest"
+  },
+  "keywords": [
+    "game",
+    "tower-defense",
+    "react",
+    "hackathon"
+  ],
+  "author": "Hackathon Team",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@mantine/core": "^8.2.4",
+    "@mantine/hooks": "^8.2.4",
+    "@tabler/icons-react": "^latest",
+    "framer-motion": "^latest",
+    "zustand": "^latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hackathon-team/server-defense.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hackathon-team/server-defense/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}
